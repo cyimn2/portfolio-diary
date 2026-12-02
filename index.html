@@ -7,7 +7,7 @@
 <title>E쁘니 일기장 앱프로젝트 — Portfolio</title>
 <meta name="description" content="하루를 나만의 일기로 간직하고, 나누고 싶은 이야기만 익명으로 공개하는 일기장 앱">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -40,7 +40,7 @@
     </div>
 
     <!-- SCREENS (Figma 레이어 순서 = 쌓임 순서) -->
-    <figure class="shot s-strip reveal"><img src="assets/home-strip.png" alt="홈 — 스트립형, 좌우로 넘겨 보는 일기 카드" width="673" height="797"></figure>
+    <figure class="shot s-strip reveal"><img src="assets/home-strip.png" srcset="assets/home-strip.png 1x, assets/home-strip@2x.png 2x" alt="홈 — 스트립형, 좌우로 넘겨 보는 일기 카드" width="673" height="797"></figure>
 
     <p class="note note-home reveal" style="--d:.1s"><span class="ln">그림이 가로로 이어지는</span><span class="ln">스트립형과 원형 이미지가</span><span class="ln">돋보이는 갤러리형 중</span><span class="ln">원하는 홈 화면을</span><span class="ln">마이페이지에서 고릅니다.</span></p>
     <p class="note note-swipe reveal" style="--d:.2s"><span class="ln">홈에서는 좌우로 넘겨</span><span class="ln">다른 일기를 발견하고,</span><span class="ln">익명 피드에서는 아래로</span><span class="ln">스크롤해 이야기를 읽습니다.</span></p>
@@ -49,29 +49,29 @@
     <p class="note note-weather reveal" style="--d:.2s"><span class="ln">실시간 날씨와 시간대에 맞는 이미지와</span><span class="ln">영상을 제공해, 화면에 생동감을 더하고</span><span class="ln">감성적인 분위기를 연출합니다.</span></p>
 
     <div class="row-mid" data-stagger=".08">
-      <figure class="shot s-03 reveal"><img src="assets/screen-03.png" alt="공개 일기 상세와 받은 의견" width="434" height="1217"></figure>
-      <figure class="shot s-02 reveal"><img src="assets/screen-02.png" alt="익명일기 전체 피드" width="434" height="797"></figure>
+      <figure class="shot s-03 reveal"><img src="assets/screen-03.png" srcset="assets/screen-03.png 1x, assets/screen-03@2x.png 2x" alt="공개 일기 상세와 받은 의견" width="434" height="1217"></figure>
+      <figure class="shot s-02 reveal"><img src="assets/screen-02.png" srcset="assets/screen-02.png 1x, assets/screen-02@2x.png 2x" alt="익명일기 전체 피드" width="434" height="797"></figure>
     </div>
 
-    <figure class="shot s-04 reveal"><img src="assets/screen-04.png" alt="내 일기 — 리스트" width="434" height="797"></figure>
-    <figure class="shot s-01 reveal" style="--d:.1s"><img src="assets/screen-01.png" alt="홈 — 갤러리형" width="428" height="791"></figure>
-    <figure class="shot s-09 reveal"><img src="assets/screen-09.png" alt="마이페이지 — 내 일기 진입과 홈 스타일 선택" width="428" height="791"></figure>
-    <figure class="shot s-05 reveal" style="--d:.08s"><img src="assets/screen-05.png" alt="내 일기 — 캘린더" width="428" height="791"></figure>
-    <figure class="shot s-06 reveal" style="--d:.16s"><img src="assets/screen-06.png" alt="내 일기 상세 — 공개 토글" width="428" height="1073"></figure>
-    <figure class="shot s-07 reveal"><img src="assets/screen-07.png" alt="공개 확인 팝업" width="428" height="791"></figure>
+    <figure class="shot s-04 reveal"><img src="assets/screen-04.png" srcset="assets/screen-04.png 1x, assets/screen-04@2x.png 2x" alt="내 일기 — 리스트" width="434" height="797"></figure>
+    <figure class="shot s-01 reveal" style="--d:.1s"><img src="assets/screen-01.png" srcset="assets/screen-01.png 1x, assets/screen-01@2x.png 2x" alt="홈 — 갤러리형" width="428" height="791"></figure>
+    <figure class="shot s-09 reveal"><img src="assets/screen-09.png" srcset="assets/screen-09.png 1x, assets/screen-09@2x.png 2x" alt="마이페이지 — 내 일기 진입과 홈 스타일 선택" width="428" height="791"></figure>
+    <figure class="shot s-05 reveal" style="--d:.08s"><img src="assets/screen-05.png" srcset="assets/screen-05.png 1x, assets/screen-05@2x.png 2x" alt="내 일기 — 캘린더" width="428" height="791"></figure>
+    <figure class="shot s-06 reveal" style="--d:.16s"><img src="assets/screen-06.png" srcset="assets/screen-06.png 1x, assets/screen-06@2x.png 2x" alt="내 일기 상세 — 공개 토글" width="428" height="1073"></figure>
+    <figure class="shot s-07 reveal"><img src="assets/screen-07.png" srcset="assets/screen-07.png 1x, assets/screen-07@2x.png 2x" alt="공개 확인 팝업" width="428" height="791"></figure>
 
     <p class="note note-list reveal"><span class="ln">리스트에서는 최근 일기와 공개 상태를 훑어보고,</span><span class="ln">캘린더에서는 날짜를 골라 지난 기록을 찾아봅니다.</span></p>
 
     <div class="row-onboard">
-      <figure class="shot s-ob2 reveal" style="--d:.08s"><img src="assets/onboarding-02.png" alt="온보딩 — 홈 화면 미리보기" width="434" height="797"></figure>
-      <figure class="shot s-ob1 reveal" style="--d:0s"><img src="assets/onboarding-01.png" alt="온보딩 — 익명으로 쓰는 비밀일기" width="434" height="797"></figure>
+      <figure class="shot s-ob2 reveal" style="--d:.08s"><img src="assets/onboarding-02.png" srcset="assets/onboarding-02.png 1x, assets/onboarding-02@2x.png 2x" alt="온보딩 — 홈 화면 미리보기" width="434" height="797"></figure>
+      <figure class="shot s-ob1 reveal" style="--d:0s"><img src="assets/onboarding-01.png" srcset="assets/onboarding-01.png 1x, assets/onboarding-01@2x.png 2x" alt="온보딩 — 익명으로 쓰는 비밀일기" width="434" height="797"></figure>
     </div>
 
-    <figure class="shot s-login reveal"><img src="assets/login.png" alt="날씨와 시간대에 따라 배경이 바뀌는 로그인 화면 3종" width="1034" height="797"></figure>
+    <figure class="shot s-login reveal"><img src="assets/login.png" srcset="assets/login.png 1x, assets/login@2x.png 2x" alt="날씨와 시간대에 따라 배경이 바뀌는 로그인 화면 3종" width="1034" height="797"></figure>
 
   </main>
 </div>
 
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>

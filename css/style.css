@@ -21,18 +21,27 @@ figure { margin: 0; }
 .ln { display: block; white-space: nowrap; }
 
 /* ---------- stage ---------- */
+/* transform: scale 은 축소된 비트맵을 다시 늘려 그려 폰 화면 속 작은 글씨가 깨지므로
+   zoom 으로 축소해 글자·이미지를 실제 표시 크기로 다시 렌더링한다 */
 .viewport {
   position: relative;
   width: 100%;
-  height: calc(var(--sh) * var(--s) * 1px);
   overflow: hidden;
 }
 .page {
-  position: absolute; top: 0; left: 50%;
+  position: relative;
   width: 1920px; height: calc(var(--sh) * 1px);
-  margin-left: -960px;
-  transform: scale(var(--s));
-  transform-origin: 50% 0;
+  margin: 0 auto;
+  zoom: var(--s);
+}
+@supports not (zoom: 1) {
+  .viewport { height: calc(var(--sh) * var(--s) * 1px); }
+  .page {
+    position: absolute; top: 0; left: 50%;
+    margin-left: -960px;
+    transform: scale(var(--s));
+    transform-origin: 50% 0;
+  }
 }
 .page > * { position: absolute; }
 

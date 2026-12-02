@@ -73,28 +73,30 @@ figure { margin: 0; }
 .note-swipe   { left: 1506px; top: 1218px; }
 .note-private { left: 1140px; top: 2330px; }
 .note-onboard { left: 822px;  top: 2808px; }
-.note-weather { left: 1430px; top: 3771px; }
+.note-weather { left: 1446px; top: 3771px; }
 .note-list    { left: 210px;  top: 3079px; line-height: 33px; letter-spacing: 0; }
 
 /* ---------- 화면 ----------
    이미지는 Figma 2x 내보내기(그림자 포함, 배경 투명).
-   폰 테두리가 이미지 안 (22, 14) 지점에서 시작하므로 Figma 좌표에서 그만큼 뺀 값 */
-.row-mid, .row-onboard { left: 0; top: 0; width: 1920px; height: 0; }
+   좌표는 Figma 1920 렌더와 픽셀 비교로 맞춘 값 (주석은 Figma 노드 좌표) */
+.row-mid, .row-onboard, .row-login { left: 0; top: 0; width: 1920px; height: 0; }
 .shot { position: absolute; }
 .shot img { width: 100%; height: auto; }
 
-.s-strip { left: 808px;  top: 1087px; width: 673px; }   /* Figma 830, 1101 */
-.s-03    { left: 808px;  top: 1706px; width: 433.5px; } /* 830, 1720 */
-.s-02    { left: 1118px; top: 1706px; width: 433.5px; } /* 1140, 1720 */
-.s-04    { left: 188px;  top: 2454px; width: 433.5px; } /* 210, 2468 */
-.s-01    { left: 498px;  top: 1219px; width: 427.5px; } /* 520, 1233 */
-.s-09    { left: 188px;  top: 1407px; width: 427.5px; } /* 210, 1421 */
-.s-05    { left: 498px;  top: 2454px; width: 427.5px; } /* 520, 2468 */
-.s-06    { left: 1428px; top: 1706px; width: 427.5px; } /* 1450, 1720 */
-.s-07    { left: 498px;  top: 1836px; width: 427.5px; } /* 520, 1850 */
-.s-ob2   { left: 1130px; top: 2904px; width: 433.5px; } /* 1152, 2918 */
-.s-ob1   { left: 808px;  top: 2904px; width: 433.5px; } /* 830, 2918 */
-.s-login { left: 508px;  top: 3567px; width: 1033.5px; }/* 530, 3581 */
+.s-strip { left: 805px;  top: 1084px; width: 673px; }   /* Figma 830, 1101 */
+.s-03    { left: 805px;  top: 1704px; width: 433.5px; } /* 830, 1720 */
+.s-02    { left: 1115px; top: 1704px; width: 433.5px; } /* 1140, 1720 */
+.s-04    { left: 185px;  top: 2452px; width: 433.5px; } /* 210, 2468 */
+.s-01    { left: 498px;  top: 1220px; width: 427.5px; } /* 520, 1233 */
+.s-09    { left: 188px;  top: 1408px; width: 427.5px; } /* 210, 1421 */
+.s-05    { left: 498px;  top: 2455px; width: 427.5px; } /* 520, 2468 */
+.s-06    { left: 1428px; top: 1707px; width: 427.5px; } /* 1450, 1720 */
+.s-07    { left: 498px;  top: 1837px; width: 427.5px; } /* 520, 1850 */
+.s-ob2   { left: 1115px; top: 2902px; width: 433.5px; } /* 1140, 2918 */
+.s-ob1   { left: 805px;  top: 2902px; width: 433.5px; } /* 830, 2918 */
+.s-login1 { left: 495px;  top: 3564px; width: 433.25px; } /* 520, 3581 */
+.s-login2 { left: 805px;  top: 3564px; width: 433.25px; } /* 830, 3581 */
+.s-login3 { left: 1115px; top: 3564px; width: 433.25px; } /* 1140, 3581 */
 
 /* =========================================================
    MOTION
